@@ -1,0 +1,16 @@
+# Node & Dependency
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Vercel & Build
+.vercel
+dist/
+build/
+
+# OS Artifacts
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
